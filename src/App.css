@@ -12,17 +12,18 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
-
+  
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  background-color: #125d70;
+  min-height: 12vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: rgb(145, 110, 13);
 }
+
 
 .App-link {
   color: #61dafb;
@@ -35,4 +36,77 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff; 
+    padding: 15px 7%;
+}
+
+.search-box{
+    display: flex;
+    align-items: center;
+    background: #242424;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.search-box input{
+    padding: 6px;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    font-size: 18px;
+    max-width: 200px;
+}
+
+.search-box input::placeholder{
+    color: #fff;
+}
+
+.search-box img{
+    width: 20px;
+    cursor: pointer;
+}
+
+.logo{
+    width: 80px;
+    cursor: pointer;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.app-wrapper{
+  width: 100vw;
+  min-height: 100vh;
+  /* background-color: #ced8ff; */
+  background:#f0f2f5;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+
+}
+
+
+.product_img{
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.product_img:hover{
+  transform: scale(1.2);
+  transition: 3s;
+
 }
