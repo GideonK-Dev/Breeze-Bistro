@@ -19,7 +19,7 @@ const SignIn = () => {
   const submit=async(e)=>{
 
     e.preventDefault()
-    setLoading("Please wait......")
+    setLoading("Please wait as we sign you in......")
 
     //Add data to data object
 
