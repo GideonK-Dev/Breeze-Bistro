@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+
 import './App.css';
 import 'bootstrap/dist/js/bootstrap.min.js'
 import 'bootstrap/dist/css/bootstrap.min.css'
@@ -8,7 +8,7 @@ import SignIn from './components/SignIn';
 import AddProducts from './components/AddProducts';
 import GetProducts from './components/GetProducts';
 import MpesaComponent from './components/MpesaComponent';
-import { useState } from 'react';
+
 function App() {
   return (
       <Router>
