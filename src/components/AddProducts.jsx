@@ -44,7 +44,7 @@ const fetchProducts=async()=>{
 
 useEffect(()=>{
   fetchProducts()
-},{})
+},[])
 
 
   return (
